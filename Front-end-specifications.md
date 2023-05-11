@@ -10,3 +10,6 @@ Here, we will lay out the front-end specs for the Query Generation
 * Text to go with the visual mockup explaining content and interactions
 
 We can attach visual mockup files directly to this page.
+
+For example:
+<img width="1181" alt="Simplified Version build 3" src="https://github.com/UMjp/cqwebsite/assets/48259275/c327f98c-149f-4b02-b863-ba1168a8e35e">
